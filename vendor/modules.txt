@@ -7,15 +7,6 @@ github.com/cespare/xxhash/v2
 # github.com/matttproud/golang_protobuf_extensions/v2 v2.0.0
 ## explicit; go 1.19
 github.com/matttproud/golang_protobuf_extensions/v2/pbutil
-# github.com/mjl-/httpinfo v0.0.2
-## explicit; go 1.12
-github.com/mjl-/httpinfo
-# github.com/mjl-/sconf v0.0.5
-## explicit; go 1.12
-github.com/mjl-/sconf
-# github.com/mjl-/xfmt v0.0.2
-## explicit; go 1.12
-github.com/mjl-/xfmt
 # github.com/prometheus/client_golang v1.18.0
 ## explicit; go 1.19
 github.com/prometheus/client_golang/prometheus
@@ -66,3 +57,12 @@ google.golang.org/protobuf/reflect/protoregistry
 google.golang.org/protobuf/runtime/protoiface
 google.golang.org/protobuf/runtime/protoimpl
 google.golang.org/protobuf/types/known/timestamppb
+# xmjl.nl/httpinfo v0.1.0
+## explicit; go 1.12
+xmjl.nl/httpinfo
+# xmjl.nl/sconf v0.0.9
+## explicit; go 1.12
+xmjl.nl/sconf
+# xmjl.nl/xfmt v0.0.3
+## explicit; go 1.12
+xmjl.nl/xfmt

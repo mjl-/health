@@ -10,9 +10,10 @@ import (
 	"strings"
 	"time"
 
-	"github.com/mjl-/httpinfo"
-	"github.com/mjl-/sconf"
 	"github.com/prometheus/client_golang/prometheus/promhttp"
+
+	"xmjl.nl/httpinfo"
+	"xmjl.nl/sconf"
 )
 
 type endpoint struct {
