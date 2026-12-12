@@ -1,4 +1,4 @@
-module github.com/mjl-/health
+module xmjl.nl/health
 
 go 1.19
 
